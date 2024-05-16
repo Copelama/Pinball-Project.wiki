@@ -27,4 +27,4 @@ To enter this system, the ball goes behind the paddles and down a small slot tha
 
 ## Wiring 
 
-The wiring for the system is very simple as seen above, consisting of a button that is connected to an Arduino Uno analog input pin and ground, and the solenoid which is wired to the button and a digital output of the Arduino Uno.
+The wiring for the system is very simple as seen above, consisting of a button that is connected to an Arduino Uno analog input pin and ground, and the solenoid which is wired to the button and a digital output of the Arduino Uno. The resistor and diode are used for current protection to prevent the solenoid from being damaged. 
