@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 My group and I implemented a version of pinball using a cardboard frame and a series of electromechanical embedded systems. Specifically, the theme of our game was based on the Celtic Football Club. For this system, I developed a ball return system to return the ball from behind the flippers to the launcher. I designed the hardware and software for this system.
 
@@ -12,3 +12,4 @@ Below are images of the return pipe system and the wiring diagram for the soleno
 </p>
 
 --- 
+
