@@ -23,7 +23,8 @@ The pipe system was simulated in Fusion Autodesk. It consists of PVC piping of v
 
 To enter this system, the ball goes behind the paddles and down a small slot that funnels it into a slot where the solenoid can launch it when a button is pressed. 
 
+---
+
 ## Wiring 
 
 The wiring for the system is very simple as seen above, simply consisting of a 
----
