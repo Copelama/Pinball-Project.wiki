@@ -13,3 +13,12 @@ Below are images of the return pipe system and the wiring diagram for the soleno
 
 --- 
 
+## Pipe System
+
+The pipe system was simulated in Fusion Autodesk. It consists of PVC piping of varying lengths and an inner diameter of 16mm. This diameter was selected as the ball is 15.3mm on average, the 16mm value ensures that the ball will fit through the pipes. The pipe is meant to get the ball from the return slot below to the small hole on the top right side of the machine as shown below. 
+
+<p align="center">
+<img src="https://github.com/ChrisLalloMiami/ECE484-Final-Individual-Project/assets/118037135/810a6765-e1dd-4360-a01b-92ed8cbd95cb" height=35% width=35%>
+<p>
+
+---
